@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "max_file_size": 67108864,
+  "notes": "Built-in rules are currently compiled into the application. This file configures safe input limits."
+}
